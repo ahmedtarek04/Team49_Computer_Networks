@@ -1,0 +1,42 @@
+================================================================================
+PERCEIVED POSITION ERROR ANALYSIS REPORT
+================================================================================
+
+Total Measurements: 4088
+
+OVERALL STATISTICS:
+--------------------------------------------------------------------------------
+  Mean Error:       0.4055
+  Median Error:     0.3000
+  95th Percentile:  0.5200
+  99th Percentile:  3.2094
+  Min Error:        0.2200
+  Max Error:        12.0800
+  Std Deviation:    0.7209
+
+PER-PLAYER BREAKDOWN:
+--------------------------------------------------------------------------------
+  Player 2:
+    Mean Error:      0.3849
+    Median Error:    0.2800
+    95th Percentile: 0.4800
+    Measurements:    1363
+
+  Player 3:
+    Mean Error:      0.4051
+    Median Error:    0.3000
+    95th Percentile: 0.5200
+    Measurements:    1363
+
+  Player 4:
+    Mean Error:      0.4266
+    Median Error:    0.3400
+    95th Percentile: 0.5600
+    Measurements:    1362
+
+================================================================================
+
+Formula used: error(t) = || position_server(t) - position_client(t) ||
+             = sqrt((x_server - x_client)^2 + (y_server - y_client)^2)
+
+================================================================================
